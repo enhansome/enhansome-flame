@@ -21,7 +21,7 @@
                 "open_issues": 0,
                 "owner": "Dannark",
                 "repo": "FlameExamples",
-                "stars": 21,
+                "stars": 20,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:18:05.254Z"
@@ -49,8 +49,8 @@
             "id": 107833072,
             "language": "Dart",
             "license": "MIT",
-            "last_commit": "2026-11-27T19:51:01Z",
-            "open_issues": 97,
+            "last_commit": "2026-11-29T06:34:40Z",
+            "open_issues": 90,
             "owner": "flame-engine",
             "repo": "flame",
             "stars": 10826,
@@ -79,11 +79,11 @@
             "id": 247117413,
             "language": "Dart",
             "license": "MIT",
-            "last_commit": "2026-11-24T11:57:32Z",
+            "last_commit": "2026-11-28T20:23:21Z",
             "open_issues": 6,
             "owner": "RafaelBarbosatec",
             "repo": "bonfire",
-            "stars": 1496,
+            "stars": 1495,
             "topics": [
               "dart",
               "flutter",
@@ -111,7 +111,7 @@
             "open_issues": 6,
             "owner": "kurtome",
             "repo": "leap",
-            "stars": 51,
+            "stars": 50,
             "topics": []
           },
           "first_seen": "2026-08-28T11:18:05.254Z"
@@ -132,7 +132,7 @@
             "open_issues": 7,
             "owner": "pleiondev",
             "repo": "flutter3d",
-            "stars": 36,
+            "stars": 35,
             "topics": [
               "3d-game",
               "3d-graphics",
@@ -183,6 +183,37 @@
             "topics": []
           },
           "first_seen": "2026-08-28T11:18:05.254Z"
+        },
+        {
+          "node_type": "item",
+          "title": "ssplayer_flame",
+          "description": "Plays SpriteStudio animations as a Flame component. SpriteStudio is a 2D animation tool: an artist adds bones, mesh deformation and effects to their own illustrations. By cri-middleware",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Plays SpriteStudio animations in Flutter apps and Flame games, with a converter CLI and live reload.",
+            "homepage": "https://cri-middleware.github.io/SSPlayerForFlutter/",
+            "id": 1298801995,
+            "language": "Dart",
+            "license": "BSD-3-Clause",
+            "last_commit": "2026-11-28T16:40:55Z",
+            "open_issues": 1,
+            "owner": "cri-middleware",
+            "repo": "SSPlayerForFlutter",
+            "stars": 0,
+            "topics": [
+              "2d-animation",
+              "dart",
+              "flame",
+              "flame-engine",
+              "flutter",
+              "gamedev",
+              "skeletal-animation",
+              "sprite-animation",
+              "spritestudio"
+            ]
+          },
+          "first_seen": "2026-11-29T07:14:34.413Z"
         }
       ],
       "title": "Plugins & Libraries"
@@ -210,7 +241,7 @@
                     "open_issues": 0,
                     "owner": "Float-like-a-dash-Sting-like-a-dart",
                     "repo": "GhostRigger",
-                    "stars": 267,
+                    "stars": 265,
                     "topics": [
                       "flame",
                       "flame-engine",
@@ -240,7 +271,7 @@
                     "open_issues": 2,
                     "owner": "Yayo-Arellano",
                     "repo": "flutter_games_compilation",
-                    "stars": 179,
+                    "stars": 177,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:18:05.254Z"
@@ -261,7 +292,7 @@
                     "open_issues": 1,
                     "owner": "ufrshubham",
                     "repo": "spacescape",
-                    "stars": 134,
+                    "stars": 133,
                     "topics": [
                       "2d-game",
                       "2d-top",
@@ -296,7 +327,7 @@
                     "open_issues": 1,
                     "owner": "lucasnlm",
                     "repo": "snaake-flutter",
-                    "stars": 81,
+                    "stars": 80,
                     "topics": [
                       "bloc",
                       "flame-engine",
@@ -324,7 +355,7 @@
                     "open_issues": 0,
                     "owner": "cherrybit-studios",
                     "repo": "bob_box",
-                    "stars": 44,
+                    "stars": 43,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:18:05.254Z"
@@ -345,7 +376,7 @@
                     "open_issues": 1,
                     "owner": "namzug16",
                     "repo": "squareshooter_flame",
-                    "stars": 38,
+                    "stars": 37,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:18:05.254Z"
@@ -387,7 +418,7 @@
                     "open_issues": 7,
                     "owner": "lucasnlm",
                     "repo": "antimine-flutter",
-                    "stars": 23,
+                    "stars": 22,
                     "topics": [
                       "flutter",
                       "flutter-flame",
@@ -468,7 +499,7 @@
                     "open_issues": 0,
                     "owner": "mglsj",
                     "repo": "visual_graphs",
-                    "stars": 7,
+                    "stars": 6,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:18:05.254Z"
@@ -496,7 +527,7 @@
                     "open_issues": 0,
                     "owner": "ufrshubham",
                     "repo": "dino_run",
-                    "stars": 252,
+                    "stars": 250,
                     "topics": [
                       "2d-game",
                       "dino",
@@ -526,7 +557,7 @@
                     "open_issues": 0,
                     "owner": "bluefireteam",
                     "repo": "bgug",
-                    "stars": 98,
+                    "stars": 97,
                     "topics": [
                       "action",
                       "bgug",
@@ -592,7 +623,7 @@
                     "open_issues": 0,
                     "owner": "ufrshubham",
                     "repo": "flame_simple_platformer",
-                    "stars": 65,
+                    "stars": 64,
                     "topics": [
                       "2d-game",
                       "dart",
@@ -629,7 +660,7 @@
                     "open_issues": 1,
                     "owner": "RafaelBarbosatec",
                     "repo": "darkness_dungeon",
-                    "stars": 470,
+                    "stars": 469,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:18:05.254Z"
@@ -657,7 +688,7 @@
                     "open_issues": 15,
                     "owner": "ernestwisniewski",
                     "repo": "aonw",
-                    "stars": 36,
+                    "stars": 35,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:18:05.254Z"
@@ -720,7 +751,7 @@
                     "open_issues": 0,
                     "owner": "Shadow60539",
                     "repo": "club_penguin_game",
-                    "stars": 118,
+                    "stars": 117,
                     "topics": [
                       "firebase",
                       "firebase-auth",
@@ -755,7 +786,7 @@
                     "open_issues": 0,
                     "owner": "ikbendewilliam",
                     "repo": "CyclingEscape",
-                    "stars": 11,
+                    "stars": 10,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:18:05.254Z"
@@ -775,7 +806,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T07:38:15.571Z",
+    "last_updated": "2026-11-29T07:14:34.413Z",
     "original_repository_info": {
       "archived": false,
       "description": "An awesome list that curates the best Flame games, projects, libraries, tools, tutorials, articles and more.",
@@ -783,11 +814,11 @@
       "id": 212109055,
       "language": null,
       "license": "CC0-1.0",
-      "last_commit": "2026-11-20T12:01:50Z",
-      "open_issues": 3,
+      "last_commit": "2026-11-28T14:28:51Z",
+      "open_issues": 0,
       "owner": "flame-engine",
       "repo": "awesome-flame",
-      "stars": 1401,
+      "stars": 1400,
       "topics": [
         "awesome",
         "awesome-list",
@@ -799,7 +830,7 @@
         "resources"
       ]
     },
-    "original_repository_sha": "2a55fddcef8bea720419e58128ed0da3624df4bf",
+    "original_repository_sha": "227cd7908dcef903d1500ec6ebff6e8e83cc2f45",
     "enhanced_repository": "enhansome/enhansome-flame",
     "enhanced_repository_description": null,
     "title": "Awesome Flame with stars"
